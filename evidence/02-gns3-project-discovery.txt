@@ -1,0 +1,51 @@
+PROJECT 05: AI-ASSISTED NETWORK AUTOMATION
+EVIDENCE 02: GNS3 PROJECT DISCOVERY
+
+Objective:
+Verify that OpenCode AI can retrieve available projects
+from the local GNS3 server through MCP.
+
+MCP Tool:
+gns3_list_projects
+
+GNS3 Server:
+Version: 2.2.61
+
+Discovered Projects:
+1. OSPF MULTI-AREA-NETWORK
+   Project ID: d9114259-6a6e-4673-a6a7-c39188118bcd
+   Status: Closed
+
+2. LAN PROJECT
+   Project ID: dd61c342-4984-40bf-b0cd-51143b3ec423
+   Status: Closed
+
+3. 03-BGP-Internet-Routing-Lab
+   Project ID: 76cea692-6075-494c-a51a-a69cb74a5bfb
+   Status: Opened
+
+4. Enterprise_Network_Infrastructure_Lab
+   Project ID: 7634fb4f-54ee-4613-8cc4-db311663dc9e
+   Status: Closed
+
+5. LAB1
+   Project ID: 4e1efb9b-4983-4b88-ae14-e39c1866ef0d
+   Status: Closed
+
+6. Enterprise_OSPF_Multi_Area_Advanced_Lab
+   Project ID: 166f09c1-4351-4ab7-81a7-8995917aa618
+   Status: Closed
+
+7. 123
+   Project ID: ba6208d8-9fbd-4ead-aebe-4ac49213289d
+   Status: Closed
+
+Summary:
+Total projects discovered: 7
+Opened projects: 1
+Closed projects: 6
+
+Safety:
+No projects were started, stopped or modified.
+
+Status: PASS

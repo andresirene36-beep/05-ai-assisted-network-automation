@@ -1,0 +1,61 @@
+digraph NetworkAutomation {
+    graph [
+        label="AI-ASSISTED NETWORK AUTOMATION ARCHITECTURE",
+        labelloc="t",
+        fontsize=20,
+        fontname="Arial",
+        rankdir=TB,
+        bgcolor="#F4F7FB",
+        pad=0.4,
+        nodesep=0.5,
+        ranksep=0.7
+    ];
+
+    node [
+        shape=box,
+        style="rounded,filled",
+        fontname="Arial",
+        fontsize=12,
+        color="#34495E",
+        penwidth=1.5,
+        margin="0.25,0.15"
+    ];
+
+    edge [
+        fontname="Arial",
+        fontsize=10,
+        color="#526579",
+        penwidth=1.6,
+        arrowsize=0.8
+    ];
+
+    user [
+        label="USER\nNetwork Engineer",
+        fillcolor="#DCE6F1"
+    ];
+
+    opencode [
+        label="OPENCODE AI\nMCP Client",
+        fillcolor="#B4D7F0"
+    ];
+
+    mcp [
+        label="GNS3 READ-ONLY MCP SERVER\nPython / FastMCP",
+        fillcolor="#B8E0D2"
+    ];
+
+    api [
+        label="GNS3 SERVER API\nLocal GNS3 Service",
+        fillcolor="#FFE0A3"
+    ];
+
+    lab [
+        label="GNS3 NETWORK LAB\n10 Cisco IOSv Routers\n6 VPCS End Devices",
+        fillcolor="#D6C5F0"
+    ];
+
+    user -> opencode [label="Natural-language request"];
+    opencode -> mcp [label="MCP over stdio"];
+    mcp -> api [label="GNS3 API requests"];
+    api -> lab [label="Project and topology data"];
+}

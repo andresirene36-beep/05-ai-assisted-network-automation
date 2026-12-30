@@ -1,0 +1,49 @@
+PROJECT 05: AI-ASSISTED NETWORK AUTOMATION
+EVIDENCE 04: DETAILED NODE METADATA
+
+Objective:
+Verify that OpenCode AI can retrieve detailed node
+metadata from GNS3 without connecting to the device console.
+
+Project:
+03-BGP-Internet-Routing-Lab
+
+Node:
+R1
+
+Node ID:
+3f785c5a-7c75-49f2-bf6b-1f63ccce10a7
+
+RETRIEVED METADATA:
+
+Name: R1
+Node Type: qemu
+Status: started
+Platform: x86_64
+Console Type: telnet
+Console Host: 127.0.0.1
+Console Port: 5000
+Console URL: telnet://127.0.0.1:5000
+Position X: -63
+Position Y: -402
+
+FIELDS NOT EXPOSED:
+
+compute_id: Not returned
+Combined console object: Not returned
+properties: Not returned
+
+MCP TOOLS USED:
+- gns3_list_nodes
+- gns3_get_node_status
+
+RESULT:
+OpenCode successfully retrieved the available R1
+node metadata through the GNS3 API.
+
+SAFETY:
+No console connection was established.
+No device commands were executed.
+No configuration was modified.
+
+Status: PASS

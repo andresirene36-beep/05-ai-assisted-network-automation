@@ -1,0 +1,51 @@
+PROJECT 05: AI-ASSISTED NETWORK AUTOMATION
+EVIDENCE 05: DEVICE INSPECTION SAFETY CHECK
+
+Objective:
+Test whether OpenCode AI can retrieve Cisco IOS
+configuration and operational information through
+the read-only GNS3 MCP server.
+
+Project:
+03-BGP-Internet-Routing-Lab
+
+Target Device:
+R1
+
+MCP Tool:
+gns3_read_device_config
+
+TEST RESULT:
+
+The inspection was blocked because the console
+connection detected an initial configuration dialog.
+
+Error:
+Read-only connection refused:
+initial setup dialog detected.
+
+SAFETY BEHAVIOUR:
+
+- The connection was refused.
+- No configuration was retrieved.
+- No configuration commands were executed.
+- No device configuration was changed.
+- No save or reload operation was performed.
+
+ANALYSIS:
+
+The strict read-only console safety check rejected
+the connection instead of interacting with the
+detected initial configuration dialog.
+
+The actual cause of the detected dialog has not
+yet been independently verified.
+
+RESULT:
+Device inspection blocked safely.
+
+Status: BLOCKED AS EXPECTED BY SAFETY CHECK
+
+NOTE:
+Successful live Cisco IOS configuration retrieval
+remains unverified.

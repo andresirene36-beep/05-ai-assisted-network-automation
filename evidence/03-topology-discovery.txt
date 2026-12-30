@@ -1,0 +1,68 @@
+PROJECT 05: AI-ASSISTED NETWORK AUTOMATION
+EVIDENCE 03: NETWORK TOPOLOGY DISCOVERY
+
+Objective:
+Verify that OpenCode AI can retrieve network topology,
+node information and link connectivity from GNS3.
+
+Project:
+03-BGP-Internet-Routing-Lab
+
+Project ID:
+76cea692-6075-494c-a51a-a69cb74a5bfb
+
+MCP Tools Used:
+- gns3_get_project
+- gns3_get_topology
+- gns3_list_nodes
+- gns3_list_links
+
+PROJECT SUMMARY:
+Project Status: Opened
+Total Nodes: 16
+Total Links: 19
+
+NODE INVENTORY:
+
+Cisco QEMU Routers:
+R1, R2, R3, R4, R5
+R6, R7, R8, R9, R10
+
+VPCS End Devices:
+PC1, PC2, PC3, PC4, PC5, PC6
+
+Node Status:
+All 16 nodes reported as started.
+
+TOPOLOGY LINKS:
+
+1. R1 Ethernet0 <-> R2 Ethernet0
+2. R1 Ethernet1 <-> R3 Ethernet0
+3. R2 Ethernet1 <-> R3 Ethernet1
+4. R3 Ethernet2 <-> R10 Ethernet0
+5. R4 Ethernet0 <-> R5 Ethernet0
+6. R4 Ethernet1 <-> R6 Ethernet0
+7. R5 Ethernet1 <-> R6 Ethernet1
+8. R7 Ethernet0 <-> R9 Ethernet0
+9. R7 Ethernet1 <-> R8 Ethernet0
+10. R9 Ethernet1 <-> R8 Ethernet1
+11. R4 Ethernet2 <-> R1 Ethernet2
+12. R3 Ethernet3 <-> R7 Ethernet2
+13. R6 Ethernet2 <-> R9 Ethernet2
+14. PC1 Ethernet0 <-> R1 Ethernet3
+15. R3 Ethernet4 <-> PC3 Ethernet0
+16. R10 Ethernet1 <-> PC4 Ethernet0
+17. R7 Ethernet3 <-> PC6 Ethernet0
+18. PC5 Ethernet0 <-> R4 Ethernet3
+19. PC2 Ethernet0 <-> R2 Ethernet2
+
+RESULT:
+OpenCode successfully retrieved project details,
+16 network nodes and 19 topology links, including
+connected interface information.
+
+SAFETY:
+No devices were started, stopped, configured or
+accessed through their consoles.
+
+Status: PASS

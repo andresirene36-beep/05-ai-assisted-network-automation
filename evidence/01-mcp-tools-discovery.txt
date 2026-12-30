@@ -1,0 +1,31 @@
+PROJECT 05: AI-ASSISTED NETWORK AUTOMATION
+EVIDENCE 01: MCP TOOL DISCOVERY
+
+Objective:
+Verify that OpenCode AI can discover the available GNS3
+Model Context Protocol (MCP) tools.
+
+MCP Server:
+gns3-readonly
+
+Discovered Tools:
+1. gns3_list_projects
+2. gns3_get_project
+3. gns3_get_topology
+4. gns3_list_nodes
+5. gns3_list_links
+6. gns3_get_link
+7. gns3_get_node_status
+8. gns3_read_device_config
+9. gns3_list_templates
+10. gns3_version
+
+Result:
+OpenCode successfully discovered all 10 registered
+GNS3 MCP tools.
+
+Safety:
+No network operation or device command was executed
+during this discovery test.
+
+Status: PASS
